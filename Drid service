@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Drid Service — Entretien d'espaces verts</title>
+
+  <!-- Tailwind CDN for quick styling -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    /* Small custom styles */
+    .hero-bg {
+      background: linear-gradient(180deg, #e6ffef 0%, #ffffff 60%);
+    }
+    .glass {
+      background: rgba(255,255,255,0.85);
+      backdrop-filter: blur(6px);
+    }
+    /* WhatsApp floating button tweaks */
+    .wa-btn { transition: transform .18s ease; }
+    .wa-btn:active { transform: scale(.98); }
+    @media (min-width: 768px) {
+      .wa-text { display:inline-block; margin-left:10px; vertical-align:middle; }
+    }
+    @media (max-width: 767px) {
+      .wa-text { display:none; }
+    }
+  </style>
+</head>
+<body class="antialiased text-gray-800 bg-slate-50">
+
+  <!-- Header -->
+  <header class="bg-green-700 text-white">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-4">
+        <!-- TODO: Remplace le src du logo par l'URL de ton logo (ou /assets/logo.png si tu places les assets) -->
+        <img id="site-logo" src="https://i.imgur.com/4Yw0KQy.png" alt="Drid Service logo" class="w-14 h-14 object-contain rounded-md bg-white p-1" />
+        <div>
+          <div class="text-lg font-extrabold">DRID SERVICE</div>
+          <div class="text-sm italic text-green-200">Votre propreté, notre priorité</div>
+        </div>
+      </div>
+      <nav class="hidden md:flex gap-6 items-center text-sm font-semibold">
+        <a href="#services" class="hover:text-green-200">Services</a>
+        <a href="#galerie" class="hover:text-green-200">Galerie</a>
+        <a href="#catalogue" class="hover:text-green-200">Catalogue</a>
+        <a href="#contact" class="hover:text-green-200">Contact</a>
+      </nav>
+      <div class="md:hidden">
+        <!-- mobile simple menu icon (non fonctionnel en paste simple) -->
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero-bg">
+    <div class="max-w-6xl mx-auto px-6 py-12 grid md:grid-cols-2 gap-8 items-center">
+      <div class="space-y-4">
+        <h1 class="text-4xl md:text-5xl font-extrabold text-green-800 leading-tight">Entretien d'espaces verts & Curage de caniveaux</h1>
+        <p class="text-lg text-gray-700">Nous utilisons des solutions modernes et écologiques — robot de désherbage, tonte professionnelle, élagage et curage — pour garder vos espaces propres, verts et sûrs.</p>
+
+        <ul class="mt-4 space-y-2 text-gray-700">
+          <li>🌿 <strong>Tonte & Désherbage</strong> — Formules régulières ou ponctuelles</li>
+          <li>🧰 <strong>Location & Vente</strong> — Matériel professionnel</li>
+          <li>💧 <strong>Curage de caniveaux</strong> — Prévention des inondations</li>
+        </ul>
+
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#contact" class="bg-green-700 text-white px-5 py-3 rounded-md font-semibold shadow">Demandez un devis</a>
+          <a href="#galerie" class="border border-green-700 text-green-700 px-5 py-3 rounded-md">Voir nos réalisations</a>
+        </div>
+
+        <div class="mt-4 text-sm text-gray-600">
+          <strong>Zone :</strong> Libreville et environs • <strong>Téléphone :</strong> 076 291 359
+        </div>
+      </div>
+
+      <div class="rounded-lg overflow-hidden shadow-lg">
+        <!-- Hero image (remplace par ta photo si tu veux) -->
+        <img src="https://i.imgur.com/5nD2xhp.jpg" alt="Technicien Drid Service" class="w-full h-80 object-cover" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="max-w-6xl mx-auto px-6 py-10">
+    <h2 class="text-3xl font-bold text-green-800 mb-6">Nos services</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="p-6 bg-white rounded-lg shadow">
+        <h3 class="font-semibold text-lg">Tonte & Désherbage</h3>
+        <p class="text-sm text-gray-600 mt-2">Tonte régulière, désherbage manuel et robotisé, bordures et ramassage.</p>
+      </div>
+      <div class="p-6 bg-white rounded-lg shadow">
+        <h3 class="font-semibold text-lg">Élagage & Taille</h3>
+        <p class="text-sm text-gray-600 mt-2">Taille de haies, élagage sécurisé, broyage des déchets.</p>
+      </div>
+      <div class="p-6 bg-white rounded-lg shadow">
+        <h3 class="font-semibold text-lg">Curage de caniveaux</h3>
+        <p class="text-sm text-gray-600 mt-2">Nettoyage des caniveaux et prévention des inondations.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galerie -->
+  <section id="galerie" class="max-w-6xl mx-auto px-6 py-10">
+    <h2 class="text-3xl font-bold text-green-800 mb-6">Galerie</h2>
+    <div class="grid sm:grid-cols-2 gap-4">
+      <img src="https://i.imgur.com/tbJ7Jm1.jpg" alt="Travaux Drid Service" class="rounded-lg shadow object-cover w-full h-56">
+      <img src="https://i.imgur.com/jPZzFaw.jpg" alt="Désherbage" class="rounded-lg shadow object-cover w-full h-56">
+      <img src="https://i.imgur.com/7m5YDjU.jpg" alt="Curage" class="rounded-lg shadow object-cover w-full h-56">
+      <img src="https://i.imgur.com/M3p9MHo.jpg" alt="Élagage" class="rounded-lg shadow object-cover w-full h-56">
+    </div>
+    <p class="mt-3 text-sm text-gray-600">Photos clients — intervention Drid Service.</p>
+  </section>
+
+  <!-- Catalogue -->
+  <section id="catalogue" class="bg-green-50 py-10">
+    <div class="max-w-4xl mx-auto text-center px-6">
+      <h2 class="text-2xl font-bold text-green-800">Catalogue & Location</h2>
+      <p class="mt-3 text-gray-600">Consultez notre catalogue de services et de matériel disponible à la vente ou à la location.</p>
+      <a href="#" id="catalogue-link" class="mt-4 inline-block bg-white border border-green-700 text-green-700 px-6 py-3 rounded-md font-semibold">Télécharger le catalogue (PDF)</a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="max-w-6xl mx-auto px-6 py-10">
+    <h2 class="text-3xl font-bold text-green-800 mb-6">Contact & Devis</h2>
+    <div class="bg-white p-6 rounded-lg shadow">
+      <form id="contactForm" class="grid md:grid-cols-2 gap-4">
+        <input type="text" name="name" placeholder="Nom complet" class="border p-3 rounded" required>
+        <input type="tel" name="phone" placeholder="Téléphone" class="border p-3 rounded" value="076 291 359" required>
+        <input type="text" name="address" placeholder="Adresse / Lieu" class="border p-3 rounded md:col-span-2">
+        <textarea name="message" rows="4" placeholder="Détails de la prestation souhaitée" class="border p-3 rounded md:col-span-2"></textarea>
+        <button type="submit" class="bg-green-700 text-white py-3 rounded-md md:col-span-2">Envoyer la demande</button>
+      </form>
+
+      <div class="mt-4 text-sm text-gray-600">
+        <strong>Téléphone :</strong> 076 291 359 • <strong>Email :</strong> contact@dridservice.gab
+      </div>
+    </div>
+  </section>
+
+  <!-- WhatsApp floating button -->
+  <a href="https://wa.me/24176291359?text=Bonjour%20%F0%9F%91%8B%20Je%20souhaite%20plus%20d%27informations%20sur%20vos%20services%20Drid%20Service." target="_blank" rel="noopener"
+     class="wa-btn fixed bottom-6 right-6 bg-green-600 text-white p-3 rounded-full shadow-lg flex items-center" aria-label="Contact WhatsApp">
+    <span class="text-2xl">💬</span>
+    <span class="wa-text font-semibold hidden md:inline-block">Discuter avec nous</span>
+  </a>
+
+  <!-- Footer -->
+  <footer class="bg-green-800 text-white py-6 mt-10">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      © 2025 Drid Service — Entretien d'espaces verts. Votre propreté, notre priorité.
+    </div>
+  </footer>
+
+  <!-- Simple form handler (example) -->
+  <script>
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      alert('Merci ! Votre demande a été reçue (mode démo). Configurez l’envoi e-mail dans Netlify forms ou via votre serveur.');
+    });
+
+    // If you host a drid_catalogue.pdf in the /assets folder, uncomment and set link:
+    // document.getElementById('catalogue-link').href = '/assets/drid_catalogue.pdf';
+  </script>
+</body>
+</html>
